@@ -1,5 +1,5 @@
 {
- "version": "65e0af901219ac5ebfc9",
+ "version": "fe1e6d5af98308b6fe56",
  "states": {
   "WA": [
    {
@@ -13,9 +13,9 @@
    },
    {
     "kind": "share",
-    "share": 0.953,
-    "value": 8203.0,
-    "month": "2026-08",
+    "share": 0.9506,
+    "value": 8652.0,
+    "month": "2026-09",
     "period": "month",
     "text": "of Washington refineries' foreign crude oil came from Canada",
     "source": "U.S. Energy Information Administration, crude oil imports"

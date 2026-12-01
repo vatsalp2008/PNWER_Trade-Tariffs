@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "version": "65e0af901219ac5ebfc9",
- "generatedAt": "2026-11-24T01:44:23Z",
+ "version": "fe1e6d5af98308b6fe56",
+ "generatedAt": "2026-12-01T04:48:28Z",
  "files": {
-  "dataset.json": "65e0af901219ac5ebfc9c06e93fed7a7b9315187228358f204e6ed3e440aef15"
+  "dataset.json": "fe1e6d5af98308b6fe56af9e855ed0e4e1da560db4594bc9cc4925b74233873f"
  },
  "quality": {
   "passed": true,
@@ -66,7 +66,7 @@
    {
     "name": "Canadian crude never exceeds all imported crude",
     "passed": true,
-    "detail": "Washington refineries, through 2026-08"
+    "detail": "Washington refineries, through 2026-09"
    },
    {
     "name": "No negative electricity trade",
