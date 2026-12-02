@@ -1,5 +1,5 @@
 {
- "version": "fe1e6d5af98308b6fe56",
+ "version": "22079e03b2915d04335d",
  "states": {
   "WA": [
    {
@@ -42,9 +42,9 @@
    },
    {
     "kind": "share",
-    "share": 0.2823,
-    "value": 853861.0,
-    "month": "2026-08",
+    "share": 0.2814,
+    "value": 850784.0,
+    "month": "2026-09",
     "period": "12 months",
     "text": "of Canadian natural gas piped into the U.S. came in at Eastport",
     "source": "U.S. Energy Information Administration, natural gas imports by point of entry"
