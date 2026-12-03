@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "version": "22079e03b2915d04335d",
- "generatedAt": "2026-12-02T12:36:02Z",
+ "version": "3aa00e9e94deaf9c74f7",
+ "generatedAt": "2026-12-03T16:44:06Z",
  "files": {
-  "dataset.json": "22079e03b2915d04335dd04c6eac51d96c321f8da8764ff10fa3e5e34b7db40c"
+  "dataset.json": "3aa00e9e94deaf9c74f73d94d09cea6cbd642cffff30f3239be63b083b1955fc"
  },
  "quality": {
   "passed": true,
@@ -76,7 +76,7 @@
    {
     "name": "Latest quarter present for all six border counties",
     "passed": true,
-    "detail": "Latest quarter 2026-Q1"
+    "detail": "Latest quarter 2026-Q2"
    },
    {
     "name": "Industry jobs never exceed all private jobs",
