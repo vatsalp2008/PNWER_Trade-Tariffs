@@ -215,6 +215,19 @@ def statcan_bc_to_wa(ym: str) -> float:
     raise RuntimeError(f"Table 12-10-0099 has no value for {ym}")
 
 
+def twelve_month_change(series: dict[str, float]) -> tuple[float, str]:
+    """Change over the 12 months to the latest month that has a value a year earlier, and that month.
+
+    Some months were never published: BLS has no October 2025 (federal government shutdown), so the October 2026
+    change can't be computed and the latest month with a year-earlier value is used instead.
+    """
+    for ym in sorted(series, reverse=True):
+        before = f"{int(ym[:4]) - 1}{ym[4:]}"
+        if before in series and series[before]:
+            return series[ym] / series[before] - 1, ym
+    raise RuntimeError("No month has a value a year earlier")
+
+
 def run_checks(trade: dict, census: dict, cimt_recent: list[dict], last_ym: str) -> list[str]:
     problems = []
     year = int(last_ym[:4]) - 1
@@ -408,9 +421,10 @@ def main() -> None:
     duty = fetch_tariffs.canada_duties(months[-12:])
     mfn = fetch_tariffs.mfn_rates()
     fx_year = sections.annual_fx(fx)
-    ip = econ["import_prices"]
-    ip_latest = max(ip)
-    us_price_change = ip[ip_latest] / ip[f"{int(ip_latest[:4]) - 1}{ip_latest[4:]}"] - 1
+    us_price_change, ip_month = twelve_month_change(econ["import_prices"])
+    if ip_month != max(econ["import_prices"]):
+        log(f"::warning::Import prices from Canada: BLS has no value a year before {max(econ['import_prices'])}; "
+            f"using the 12 months to {ip_month}.")
     economy, jur_economy, affordability, scenario = {}, {}, {}, {}
     for j in US_STATES + PROVINCES:
         if j in US_STATES:
