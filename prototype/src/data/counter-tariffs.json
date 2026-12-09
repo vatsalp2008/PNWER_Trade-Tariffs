@@ -1,8 +1,8 @@
 {
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "window": [
-  "2025-10",
-  "2026-09"
+  "2025-11",
+  "2026-10"
  ],
  "measures": [
   {
@@ -24,7 +24,7 @@
    "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2026-186/FullText.html",
    "verified": false,
    "note": "Finance Canada's C$27.6B covers the whole September 2026 package (this order plus the steel and aluminum increase); no per-order value was published. Fish and seafood were dropped from the draft before the order was made.",
-   "canadaImportsUsd": 13900.0
+   "canadaImportsUsd": 13700.0
   },
   {
    "id": "ca-counter-metals",
@@ -44,7 +44,7 @@
    "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2025-95/FullText.html",
    "verified": false,
    "note": "In force since March 13, 2025 at 25%; most items rose to 50% on Sept 8, 2026. Many specific steel and aluminum products have relief (remission) for all importers.",
-   "canadaImportsUsd": 8940.0
+   "canadaImportsUsd": 8910.0
   },
   {
    "id": "ca-counter-autos",
@@ -63,7 +63,7 @@
    "sourceUrl": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2025-118/FullText.html",
    "verified": false,
    "note": "25% on vehicles that don't qualify under CUSMA; qualifying vehicles pay 25% on their non-Canadian, non-Mexican content. Trucks over 5 tonnes are exempt.",
-   "canadaImportsUsd": 22000.0
+   "canadaImportsUsd": 21400.0
   }
  ],
  "ended": [
@@ -91,78 +91,78 @@
    "name": "Washington",
    "scopes": {
     "all": {
-     "duties": 224.0,
-     "covered": 532.0,
-     "trade": 6790.0
+     "duties": 214.0,
+     "covered": 510.0,
+     "trade": 6760.0
     },
     "ag": {
-     "duties": 9.87,
-     "covered": 21.4,
+     "duties": 9.09,
+     "covered": 19.5,
      "trade": 1390.0
     },
     "livestock": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 54.8
+     "trade": 48.4
     },
     "grains": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 74.5
+     "trade": 72.5
     },
     "produce": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 590.0
+     "trade": 596.0
     },
     "seafood": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 251.0
+     "trade": 253.0
     },
     "dairy": {
-     "duties": 2.58,
-     "covered": 6.79,
-     "trade": 29.4
+     "duties": 2.51,
+     "covered": 6.36,
+     "trade": 32.0
     },
     "beverages": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 26.2
+     "trade": 25.8
     },
     "agother": {
-     "duties": 7.29,
-     "covered": 14.6,
+     "duties": 6.58,
+     "covered": 13.2,
      "trade": 359.0
     },
     "energy": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 530.0
+     "trade": 529.0
     },
     "crude": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 236.0
+     "trade": 245.0
     },
     "natgas": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 5.56
+     "trade": 6.83
     },
     "electricity": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 235.0
+     "trade": 224.0
     },
     "energyother": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 53.3
+     "trade": 52.6
     },
     "mfg": {
-     "duties": 33.6,
-     "covered": 122.0,
+     "duties": 32.9,
+     "covered": 119.0,
      "trade": 2800.0
     },
     "aerospace": {
@@ -171,173 +171,173 @@
      "trade": 1390.0
     },
     "machinery": {
-     "duties": 14.2,
-     "covered": 66.0,
-     "trade": 586.0
+     "duties": 13.7,
+     "covered": 63.6,
+     "trade": 580.0
     },
     "autos": {
-     "duties": 1.64,
-     "covered": 6.53,
+     "duties": 1.51,
+     "covered": 6.03,
      "trade": 180.0
     },
     "electronics": {
-     "duties": 13.5,
-     "covered": 32.4,
-     "trade": 546.0
+     "duties": 13.2,
+     "covered": 31.5,
+     "trade": 544.0
     },
     "mfgother": {
-     "duties": 4.25,
-     "covered": 17.0,
+     "duties": 4.48,
+     "covered": 17.9,
      "trade": 104.0
     },
     "forest": {
-     "duties": 91.4,
-     "covered": 202.0,
-     "trade": 759.0
+     "duties": 86.9,
+     "covered": 192.0,
+     "trade": 739.0
     },
     "lumber": {
-     "duties": 8.58,
-     "covered": 34.3,
-     "trade": 40.4
+     "duties": 8.05,
+     "covered": 32.2,
+     "trade": 38.1
     },
     "woodprod": {
-     "duties": 18.9,
-     "covered": 38.3,
-     "trade": 203.0
+     "duties": 16.8,
+     "covered": 34.1,
+     "trade": 195.0
     },
     "paper": {
-     "duties": 64.0,
-     "covered": 130.0,
-     "trade": 516.0
+     "duties": 62.1,
+     "covered": 126.0,
+     "trade": 506.0
     },
     "metals": {
-     "duties": 74.7,
-     "covered": 158.0,
-     "trade": 614.0
+     "duties": 71.3,
+     "covered": 151.0,
+     "trade": 598.0
     },
     "steel": {
-     "duties": 54.5,
-     "covered": 113.0,
-     "trade": 121.0
+     "duties": 51.8,
+     "covered": 107.0,
+     "trade": 115.0
     },
     "aluminum": {
-     "duties": 12.0,
-     "covered": 24.4,
-     "trade": 126.0
+     "duties": 12.1,
+     "covered": 24.7,
+     "trade": 128.0
     },
     "critmin": {
-     "duties": 0.00316,
-     "covered": 0.00633,
-     "trade": 90.3
+     "duties": 0.00346,
+     "covered": 0.00692,
+     "trade": 90.1
     },
     "metalsother": {
-     "duties": 8.2,
-     "covered": 20.7,
-     "trade": 276.0
+     "duties": 7.33,
+     "covered": 18.8,
+     "trade": 265.0
     },
     "chem": {
-     "duties": 8.87,
-     "covered": 17.7,
-     "trade": 507.0
+     "duties": 8.64,
+     "covered": 17.3,
+     "trade": 504.0
     },
     "fertilizer": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 8.61
+     "trade": 8.42
     },
     "plastics": {
-     "duties": 7.47,
-     "covered": 14.9,
-     "trade": 245.0
+     "duties": 7.42,
+     "covered": 14.8,
+     "trade": 243.0
     },
     "chemicals": {
-     "duties": 1.4,
-     "covered": 2.8,
+     "duties": 1.22,
+     "covered": 2.44,
      "trade": 253.0
     },
     "other": {
-     "duties": 5.32,
-     "covered": 10.8,
-     "trade": 189.0
+     "duties": 5.47,
+     "covered": 11.2,
+     "trade": 203.0
     },
     "consumer": {
-     "duties": 5.32,
-     "covered": 10.8,
-     "trade": 175.0
+     "duties": 5.47,
+     "covered": 11.2,
+     "trade": 189.0
     },
     "special": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 13.6
+     "trade": 13.7
     }
    },
    "byMeasure": {
-    "ca-counter-2026": 162.0,
-    "ca-counter-metals": 61.7
+    "ca-counter-2026": 155.0,
+    "ca-counter-metals": 59.7
    },
    "byPartner": {
-    "BC": 168.0,
-    "AB": 6.16,
-    "SK": 0.636,
+    "BC": 160.0,
+    "AB": 5.96,
+    "SK": 0.645,
     "YT": 1.54e-05,
     "NT": 0.0,
-    "other": 48.9
+    "other": 47.6
    },
    "top": [
     {
      "hs4": "4819",
      "name": "Cartons & boxes",
-     "covered": 105.0,
-     "duties": 52.4,
+     "covered": 102.0,
+     "duties": 51.1,
      "rate": 0.5
     },
     {
      "hs4": "4412",
      "name": "Plywood",
-     "covered": 25.6,
-     "duties": 12.8,
+     "covered": 22.1,
+     "duties": 11.0,
      "rate": 0.5
     },
     {
      "hs4": "8517",
      "name": "Phones & network gear",
-     "covered": 21.6,
-     "duties": 10.8,
+     "covered": 21.2,
+     "duties": 10.6,
      "rate": 0.5
     },
     {
      "hs4": "7308",
      "name": "Steel structures",
-     "covered": 19.4,
-     "duties": 9.72,
+     "covered": 17.9,
+     "duties": 8.94,
      "rate": 0.5
     },
     {
      "hs4": "4407",
      "name": "Softwood lumber",
-     "covered": 34.3,
-     "duties": 8.58,
+     "covered": 32.2,
+     "duties": 8.05,
      "rate": 0.25
     },
     {
-     "hs4": "1901",
-     "name": "Flour & malt food preparations",
-     "covered": 12.9,
-     "duties": 6.44,
+     "hs4": "7606",
+     "name": "Aluminum plate & sheet",
+     "covered": 12.6,
+     "duties": 6.32,
      "rate": 0.5
     },
     {
      "hs4": "7318",
      "name": "Steel screws, bolts & nuts",
-     "covered": 12.8,
-     "duties": 6.39,
+     "covered": 12.4,
+     "duties": 6.2,
      "rate": 0.5
     },
     {
-     "hs4": "7606",
-     "name": "Aluminum plate & sheet",
-     "covered": 12.3,
-     "duties": 6.13,
+     "hs4": "1901",
+     "name": "Flour & malt food preparations",
+     "covered": 11.4,
+     "duties": 5.71,
      "rate": 0.5
     }
    ]
@@ -346,59 +346,59 @@
    "name": "Oregon",
    "scopes": {
     "all": {
-     "duties": 110.0,
-     "covered": 258.0,
+     "duties": 106.0,
+     "covered": 250.0,
      "trade": 2350.0
     },
     "ag": {
-     "duties": 4.97,
+     "duties": 4.96,
      "covered": 9.99,
-     "trade": 691.0
+     "trade": 700.0
     },
     "livestock": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 31.3
+     "trade": 22.1
     },
     "grains": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 75.0
+     "trade": 75.6
     },
     "produce": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 359.0
+     "trade": 374.0
     },
     "seafood": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 23.8
+     "trade": 26.2
     },
     "dairy": {
-     "duties": 0.985,
-     "covered": 2.02,
-     "trade": 2.14
+     "duties": 0.998,
+     "covered": 2.08,
+     "trade": 2.19
     },
     "beverages": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 22.3
+     "trade": 22.1
     },
     "agother": {
-     "duties": 3.99,
-     "covered": 7.97,
+     "duties": 3.96,
+     "covered": 7.92,
      "trade": 177.0
     },
     "energy": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 116.0
+     "trade": 118.0
     },
     "crude": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 113.0
+     "trade": 115.0
     },
     "natgas": {
      "duties": 0.0,
@@ -413,186 +413,186 @@
     "energyother": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 2.15
+     "trade": 2.2
     },
     "mfg": {
-     "duties": 9.14,
-     "covered": 39.7,
-     "trade": 624.0
+     "duties": 9.34,
+     "covered": 41.4,
+     "trade": 621.0
     },
     "aerospace": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 36.3
+     "trade": 43.0
     },
     "machinery": {
-     "duties": 5.34,
-     "covered": 29.0,
-     "trade": 199.0
+     "duties": 5.67,
+     "covered": 31.0,
+     "trade": 201.0
     },
     "autos": {
-     "duties": 1.19,
-     "covered": 4.73,
-     "trade": 134.0
+     "duties": 1.14,
+     "covered": 4.54,
+     "trade": 126.0
     },
     "electronics": {
-     "duties": 2.58,
-     "covered": 5.87,
-     "trade": 242.0
+     "duties": 2.5,
+     "covered": 5.71,
+     "trade": 238.0
     },
     "mfgother": {
-     "duties": 0.0321,
-     "covered": 0.128,
-     "trade": 12.9
+     "duties": 0.0314,
+     "covered": 0.125,
+     "trade": 11.7
     },
     "forest": {
-     "duties": 35.6,
-     "covered": 84.9,
-     "trade": 234.0
+     "duties": 32.9,
+     "covered": 78.6,
+     "trade": 224.0
     },
     "lumber": {
-     "duties": 6.49,
-     "covered": 25.9,
-     "trade": 28.6
+     "duties": 6.08,
+     "covered": 24.3,
+     "trade": 27.0
     },
     "woodprod": {
-     "duties": 25.8,
-     "covered": 52.3,
-     "trade": 181.0
+     "duties": 23.6,
+     "covered": 47.9,
+     "trade": 173.0
     },
     "paper": {
-     "duties": 3.32,
-     "covered": 6.68,
-     "trade": 24.2
+     "duties": 3.2,
+     "covered": 6.44,
+     "trade": 23.7
     },
     "metals": {
-     "duties": 54.7,
-     "covered": 113.0,
-     "trade": 380.0
+     "duties": 53.8,
+     "covered": 111.0,
+     "trade": 379.0
     },
     "steel": {
-     "duties": 33.7,
-     "covered": 67.7,
-     "trade": 74.1
+     "duties": 33.0,
+     "covered": 66.3,
+     "trade": 73.0
     },
     "aluminum": {
-     "duties": 14.3,
-     "covered": 28.7,
-     "trade": 28.9
+     "duties": 14.4,
+     "covered": 28.8,
+     "trade": 29.0
     },
     "critmin": {
-     "duties": 0.00435,
-     "covered": 0.00869,
-     "trade": 94.9
+     "duties": 0.00612,
+     "covered": 0.0122,
+     "trade": 97.1
     },
     "metalsother": {
-     "duties": 6.59,
-     "covered": 16.4,
-     "trade": 182.0
+     "duties": 6.31,
+     "covered": 15.6,
+     "trade": 180.0
     },
     "chem": {
-     "duties": 1.94,
-     "covered": 3.88,
-     "trade": 244.0
+     "duties": 1.97,
+     "covered": 3.95,
+     "trade": 250.0
     },
     "fertilizer": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.629
+     "trade": 0.611
     },
     "plastics": {
-     "duties": 1.34,
-     "covered": 2.68,
-     "trade": 124.0
+     "duties": 1.38,
+     "covered": 2.76,
+     "trade": 127.0
     },
     "chemicals": {
-     "duties": 0.602,
-     "covered": 1.2,
-     "trade": 119.0
+     "duties": 0.592,
+     "covered": 1.18,
+     "trade": 123.0
     },
     "other": {
-     "duties": 3.19,
-     "covered": 6.6,
-     "trade": 58.2
+     "duties": 2.73,
+     "covered": 5.67,
+     "trade": 55.9
     },
     "consumer": {
-     "duties": 3.19,
-     "covered": 6.6,
-     "trade": 56.3
+     "duties": 2.73,
+     "covered": 5.67,
+     "trade": 54.1
     },
     "special": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 1.97
+     "trade": 1.78
     }
    },
    "byMeasure": {
-    "ca-counter-2026": 61.6,
-    "ca-counter-metals": 48.0
+    "ca-counter-2026": 58.3,
+    "ca-counter-metals": 47.4
    },
    "byPartner": {
-    "BC": 77.6,
-    "AB": 5.68,
-    "SK": 0.228,
+    "BC": 74.4,
+    "AB": 5.38,
+    "SK": 0.223,
     "YT": 0.0,
     "NT": 0.0,
-    "other": 26.0
+    "other": 25.7
    },
    "top": [
     {
      "hs4": "4412",
      "name": "Plywood",
-     "covered": 49.6,
-     "duties": 24.8,
+     "covered": 45.2,
+     "duties": 22.6,
      "rate": 0.5
     },
     {
      "hs4": "7604",
      "name": "Aluminum bars & profiles",
-     "covered": 21.9,
-     "duties": 10.9,
+     "covered": 21.3,
+     "duties": 10.6,
      "rate": 0.5
     },
     {
      "hs4": "7213",
      "name": "Hot-rolled steel bars & rods (coils)",
-     "covered": 21.8,
-     "duties": 10.9,
+     "covered": 20.9,
+     "duties": 10.5,
      "rate": 0.5
     },
     {
      "hs4": "7305",
      "name": "Large steel pipes",
-     "covered": 21.0,
-     "duties": 10.5,
+     "covered": 20.2,
+     "duties": 10.1,
      "rate": 0.5
     },
     {
      "hs4": "4407",
      "name": "Softwood lumber",
-     "covered": 25.9,
-     "duties": 6.49,
+     "covered": 24.3,
+     "duties": 6.08,
      "rate": 0.25
     },
     {
      "hs4": "6809",
      "name": "Plaster products (drywall)",
-     "covered": 9.21,
-     "duties": 4.6,
+     "covered": 8.95,
+     "duties": 4.47,
      "rate": 0.5
     },
     {
      "hs4": "1901",
      "name": "Flour & malt food preparations",
-     "covered": 7.97,
-     "duties": 3.99,
+     "covered": 7.92,
+     "duties": 3.96,
      "rate": 0.5
     },
     {
      "hs4": "7214",
      "name": "Steel bars & rods",
-     "covered": 4.91,
-     "duties": 2.46,
+     "covered": 5.11,
+     "duties": 2.55,
      "rate": 0.5
     }
    ]
@@ -601,64 +601,64 @@
    "name": "Idaho",
    "scopes": {
     "all": {
-     "duties": 36.0,
-     "covered": 84.9,
-     "trade": 1940.0
+     "duties": 35.3,
+     "covered": 82.9,
+     "trade": 1950.0
     },
     "ag": {
-     "duties": 3.32,
-     "covered": 6.85,
-     "trade": 548.0
+     "duties": 2.97,
+     "covered": 6.18,
+     "trade": 543.0
     },
     "livestock": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 270.0
+     "trade": 267.0
     },
     "grains": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 39.5
+     "trade": 39.4
     },
     "produce": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 69.5
+     "trade": 71.9
     },
     "seafood": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.444
+     "trade": 0.464
     },
     "dairy": {
-     "duties": 1.84,
-     "covered": 3.89,
-     "trade": 37.7
+     "duties": 1.67,
+     "covered": 3.57,
+     "trade": 36.8
     },
     "beverages": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 6.11
+     "trade": 6.48
     },
     "agother": {
-     "duties": 1.48,
-     "covered": 2.96,
-     "trade": 124.0
+     "duties": 1.31,
+     "covered": 2.61,
+     "trade": 121.0
     },
     "energy": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 2.66
+     "trade": 2.68
     },
     "crude": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 2.09
+     "trade": 2.11
     },
     "natgas": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.0753
+     "trade": 0.0758
     },
     "electricity": {
      "duties": 0.0,
@@ -671,9 +671,9 @@
      "trade": 0.492
     },
     "mfg": {
-     "duties": 4.66,
-     "covered": 19.9,
-     "trade": 208.0
+     "duties": 4.41,
+     "covered": 18.9,
+     "trade": 209.0
     },
     "aerospace": {
      "duties": 0.0,
@@ -681,173 +681,173 @@
      "trade": 14.9
     },
     "machinery": {
-     "duties": 1.08,
-     "covered": 6.26,
-     "trade": 67.0
+     "duties": 1.1,
+     "covered": 6.35,
+     "trade": 66.4
     },
     "autos": {
-     "duties": 3.06,
-     "covered": 12.2,
-     "trade": 43.3
+     "duties": 2.8,
+     "covered": 11.2,
+     "trade": 42.5
     },
     "electronics": {
-     "duties": 0.517,
+     "duties": 0.518,
      "covered": 1.4,
-     "trade": 81.2
+     "trade": 83.7
     },
     "mfgother": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 1.68
+     "trade": 1.73
     },
     "forest": {
-     "duties": 19.1,
-     "covered": 39.1,
-     "trade": 85.4
+     "duties": 18.6,
+     "covered": 38.1,
+     "trade": 88.0
     },
     "lumber": {
-     "duties": 0.345,
-     "covered": 1.38,
-     "trade": 5.25
+     "duties": 0.321,
+     "covered": 1.28,
+     "trade": 5.53
     },
     "woodprod": {
-     "duties": 13.1,
-     "covered": 26.3,
-     "trade": 43.5
+     "duties": 12.8,
+     "covered": 25.7,
+     "trade": 43.0
     },
     "paper": {
-     "duties": 5.69,
-     "covered": 11.4,
-     "trade": 36.7
+     "duties": 5.53,
+     "covered": 11.1,
+     "trade": 39.4
     },
     "metals": {
-     "duties": 2.55,
-     "covered": 6.26,
-     "trade": 586.0
+     "duties": 2.53,
+     "covered": 6.19,
+     "trade": 591.0
     },
     "steel": {
-     "duties": 1.41,
-     "covered": 3.01,
-     "trade": 3.03
+     "duties": 1.4,
+     "covered": 2.98,
+     "trade": 3.01
     },
     "aluminum": {
-     "duties": 0.498,
-     "covered": 1.0,
-     "trade": 1.15
+     "duties": 0.501,
+     "covered": 1.01,
+     "trade": 1.16
     },
     "critmin": {
-     "duties": 0.00176,
-     "covered": 0.00353,
-     "trade": 571.0
+     "duties": 0.0,
+     "covered": 0.0,
+     "trade": 577.0
     },
     "metalsother": {
-     "duties": 0.64,
-     "covered": 2.25,
-     "trade": 10.2
+     "duties": 0.621,
+     "covered": 2.2,
+     "trade": 9.99
     },
     "chem": {
-     "duties": 5.83,
-     "covered": 11.7,
-     "trade": 504.0
+     "duties": 6.22,
+     "covered": 12.4,
+     "trade": 512.0
     },
     "fertilizer": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 334.0
+     "trade": 341.0
     },
     "plastics": {
-     "duties": 0.809,
-     "covered": 1.62,
-     "trade": 46.3
+     "duties": 0.805,
+     "covered": 1.61,
+     "trade": 48.3
     },
     "chemicals": {
-     "duties": 5.02,
-     "covered": 10.0,
-     "trade": 124.0
+     "duties": 5.42,
+     "covered": 10.8,
+     "trade": 123.0
     },
     "other": {
-     "duties": 0.543,
-     "covered": 1.09,
-     "trade": 6.5
+     "duties": 0.528,
+     "covered": 1.06,
+     "trade": 6.35
     },
     "consumer": {
-     "duties": 0.543,
-     "covered": 1.09,
-     "trade": 5.7
+     "duties": 0.528,
+     "covered": 1.06,
+     "trade": 5.64
     },
     "special": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.795
+     "trade": 0.712
     }
    },
    "byMeasure": {
-    "ca-counter-2026": 34.1,
+    "ca-counter-2026": 33.4,
     "ca-counter-metals": 1.88
    },
    "byPartner": {
-    "BC": 10.1,
-    "AB": 4.42,
-    "SK": 0.294,
+    "BC": 9.23,
+    "AB": 4.23,
+    "SK": 0.282,
     "YT": 0.0,
     "NT": 0.0,
-    "other": 21.2
+    "other": 21.5
    },
    "top": [
     {
      "hs4": "4412",
      "name": "Plywood",
-     "covered": 24.3,
-     "duties": 12.2,
+     "covered": 23.7,
+     "duties": 11.9,
      "rate": 0.5
     },
     {
      "hs4": "4810",
      "name": "Coated paper",
-     "covered": 8.97,
-     "duties": 4.48,
+     "covered": 8.77,
+     "duties": 4.38,
      "rate": 0.5
     },
     {
      "hs4": "8716",
      "name": "Trailers",
-     "covered": 12.2,
-     "duties": 3.06,
+     "covered": 11.2,
+     "duties": 2.79,
      "rate": 0.25
-    },
-    {
-     "hs4": "3504",
-     "name": "Peptones & other proteins",
-     "covered": 3.77,
-     "duties": 1.89,
-     "rate": 0.5
     },
     {
      "hs4": "3502",
      "name": "Egg & milk proteins (albumins)",
-     "covered": 3.73,
-     "duties": 1.86,
+     "covered": 4.5,
+     "duties": 2.25,
+     "rate": 0.5
+    },
+    {
+     "hs4": "3504",
+     "name": "Peptones & other proteins",
+     "covered": 3.85,
+     "duties": 1.93,
      "rate": 0.5
     },
     {
      "hs4": "1901",
      "name": "Flour & malt food preparations",
-     "covered": 2.66,
-     "duties": 1.33,
+     "covered": 2.31,
+     "duties": 1.15,
      "rate": 0.5
     },
     {
      "hs4": "0404",
      "name": "Whey",
-     "covered": 2.37,
-     "duties": 1.19,
+     "covered": 2.16,
+     "duties": 1.08,
      "rate": 0.5
     },
     {
      "hs4": "4819",
      "name": "Cartons & boxes",
-     "covered": 2.08,
-     "duties": 1.04,
+     "covered": 1.95,
+     "duties": 0.975,
      "rate": 0.5
     }
    ]
@@ -856,24 +856,24 @@
    "name": "Montana",
    "scopes": {
     "all": {
-     "duties": 5.84,
-     "covered": 20.4,
-     "trade": 1100.0
+     "duties": 5.79,
+     "covered": 20.2,
+     "trade": 1110.0
     },
     "ag": {
-     "duties": 0.00282,
-     "covered": 0.00565,
-     "trade": 534.0
+     "duties": 0.0018,
+     "covered": 0.0036,
+     "trade": 572.0
     },
     "livestock": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 417.0
+     "trade": 457.0
     },
     "grains": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 96.4
+     "trade": 96.3
     },
     "produce": {
      "duties": 0.0,
@@ -883,198 +883,198 @@
     "seafood": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 3.05e-05
+     "trade": 0.0174
     },
     "dairy": {
      "duties": 9.09e-05,
      "covered": 0.000182,
-     "trade": 1.62
+     "trade": 1.43
     },
     "beverages": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.159
+     "trade": 0.149
     },
     "agother": {
-     "duties": 0.00273,
-     "covered": 0.00546,
-     "trade": 17.5
+     "duties": 0.00171,
+     "covered": 0.00342,
+     "trade": 16.5
     },
     "energy": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 126.0
+     "trade": 111.0
     },
     "crude": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 124.0
+     "trade": 109.0
     },
     "natgas": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.592
+     "trade": 0.456
     },
     "electricity": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 1.05
+     "trade": 0.963
     },
     "energyother": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.164
+     "trade": 0.165
     },
     "mfg": {
-     "duties": 2.97,
-     "covered": 13.9,
-     "trade": 81.9
+     "duties": 2.95,
+     "covered": 13.8,
+     "trade": 82.7
     },
     "aerospace": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 4.49
+     "trade": 4.69
     },
     "machinery": {
-     "duties": 1.14,
-     "covered": 6.61,
-     "trade": 34.0
+     "duties": 1.15,
+     "covered": 6.67,
+     "trade": 34.4
     },
     "autos": {
-     "duties": 1.76,
-     "covered": 7.02,
-     "trade": 24.1
+     "duties": 1.73,
+     "covered": 6.89,
+     "trade": 24.0
     },
     "electronics": {
-     "duties": 0.0607,
-     "covered": 0.233,
-     "trade": 14.1
+     "duties": 0.0624,
+     "covered": 0.24,
+     "trade": 14.6
     },
     "mfgother": {
-     "duties": 0.0135,
-     "covered": 0.0539,
-     "trade": 5.16
+     "duties": 0.0092,
+     "covered": 0.0368,
+     "trade": 5.03
     },
     "forest": {
-     "duties": 0.574,
-     "covered": 1.66,
+     "duties": 0.528,
+     "covered": 1.5,
      "trade": 8.14
     },
     "lumber": {
-     "duties": 0.244,
-     "covered": 0.977,
-     "trade": 0.998
+     "duties": 0.212,
+     "covered": 0.848,
+     "trade": 0.87
     },
     "woodprod": {
-     "duties": 0.173,
-     "covered": 0.366,
-     "trade": 3.61
+     "duties": 0.186,
+     "covered": 0.392,
+     "trade": 3.4
     },
     "paper": {
-     "duties": 0.157,
-     "covered": 0.318,
-     "trade": 3.53
+     "duties": 0.13,
+     "covered": 0.263,
+     "trade": 3.86
     },
     "metals": {
-     "duties": 1.21,
-     "covered": 2.66,
-     "trade": 317.0
+     "duties": 1.25,
+     "covered": 2.74,
+     "trade": 306.0
     },
     "steel": {
-     "duties": 0.852,
-     "covered": 1.73,
-     "trade": 9.12
+     "duties": 0.925,
+     "covered": 1.88,
+     "trade": 9.42
     },
     "aluminum": {
-     "duties": 0.221,
-     "covered": 0.443,
-     "trade": 0.472
+     "duties": 0.209,
+     "covered": 0.419,
+     "trade": 0.448
     },
     "critmin": {
-     "duties": 0.0257,
-     "covered": 0.0514,
-     "trade": 255.0
+     "duties": 0.00198,
+     "covered": 0.00396,
+     "trade": 242.0
     },
     "metalsother": {
-     "duties": 0.113,
-     "covered": 0.435,
-     "trade": 52.1
+     "duties": 0.117,
+     "covered": 0.439,
+     "trade": 54.3
     },
     "chem": {
-     "duties": 0.522,
+     "duties": 0.52,
      "covered": 1.04,
-     "trade": 24.9
+     "trade": 24.3
     },
     "fertilizer": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 1.23
+     "trade": 1.26
     },
     "plastics": {
-     "duties": 0.0882,
-     "covered": 0.176,
-     "trade": 4.9
+     "duties": 0.0917,
+     "covered": 0.183,
+     "trade": 4.78
     },
     "chemicals": {
-     "duties": 0.434,
-     "covered": 0.867,
-     "trade": 18.7
+     "duties": 0.428,
+     "covered": 0.857,
+     "trade": 18.2
     },
     "other": {
-     "duties": 0.56,
-     "covered": 1.13,
-     "trade": 7.68
+     "duties": 0.539,
+     "covered": 1.09,
+     "trade": 7.43
     },
     "consumer": {
-     "duties": 0.56,
-     "covered": 1.13,
-     "trade": 7.26
+     "duties": 0.539,
+     "covered": 1.09,
+     "trade": 6.82
     },
     "special": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.418
+     "trade": 0.617
     }
    },
    "byMeasure": {
-    "ca-counter-2026": 4.78,
-    "ca-counter-metals": 1.07
+    "ca-counter-2026": 4.67,
+    "ca-counter-metals": 1.13
    },
    "byPartner": {
-    "BC": 0.848,
-    "AB": 2.18,
-    "SK": 0.266,
+    "BC": 0.771,
+    "AB": 2.13,
+    "SK": 0.281,
     "YT": 0.0,
     "NT": 0.0,
-    "other": 2.55
+    "other": 2.61
    },
    "top": [
     {
      "hs4": "8716",
      "name": "Trailers",
-     "covered": 7.0,
-     "duties": 1.75,
+     "covered": 6.87,
+     "duties": 1.72,
      "rate": 0.25
-    },
-    {
-     "hs4": "9506",
-     "name": "Sports equipment",
-     "covered": 0.982,
-     "duties": 0.491,
-     "rate": 0.5
     },
     {
      "hs4": "7318",
      "name": "Steel screws, bolts & nuts",
-     "covered": 0.848,
-     "duties": 0.424,
+     "covered": 0.957,
+     "duties": 0.478,
+     "rate": 0.5
+    },
+    {
+     "hs4": "9506",
+     "name": "Sports equipment",
+     "covered": 0.925,
+     "duties": 0.463,
      "rate": 0.5
     },
     {
      "hs4": "8433",
      "name": "Harvesting machinery",
-     "covered": 2.65,
-     "duties": 0.398,
+     "covered": 2.62,
+     "duties": 0.392,
      "rate": 0.15
     },
     {
@@ -1087,22 +1087,22 @@
     {
      "hs4": "8431",
      "name": "Machinery parts",
-     "covered": 2.19,
-     "duties": 0.346,
-     "rate": 0.158
+     "covered": 2.16,
+     "duties": 0.341,
+     "rate": 0.157
     },
     {
      "hs4": "4407",
      "name": "Softwood lumber",
-     "covered": 0.977,
-     "duties": 0.244,
+     "covered": 0.848,
+     "duties": 0.212,
      "rate": 0.25
     },
     {
      "hs4": "8413",
      "name": "Pumps",
-     "covered": 0.672,
-     "duties": 0.168,
+     "covered": 0.705,
+     "duties": 0.176,
      "rate": 0.25
     }
    ]
@@ -1111,14 +1111,14 @@
    "name": "Alaska",
    "scopes": {
     "all": {
-     "duties": 1.88,
-     "covered": 5.17,
-     "trade": 914.0
+     "duties": 1.8,
+     "covered": 4.78,
+     "trade": 824.0
     },
     "ag": {
      "duties": 1.01e-05,
      "covered": 2.03e-05,
-     "trade": 154.0
+     "trade": 151.0
     },
     "livestock": {
      "duties": 0.0,
@@ -1133,12 +1133,12 @@
     "produce": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.0191
+     "trade": 0.0187
     },
     "seafood": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 134.0
+     "trade": 129.0
     },
     "dairy": {
      "duties": 0.0,
@@ -1153,17 +1153,17 @@
     "agother": {
      "duties": 1.01e-05,
      "covered": 2.03e-05,
-     "trade": 19.4
+     "trade": 20.9
     },
     "energy": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 77.2
+     "trade": 75.7
     },
     "crude": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 76.3
+     "trade": 74.8
     },
     "natgas": {
      "duties": 0.0,
@@ -1181,39 +1181,39 @@
      "trade": 0.911
     },
     "mfg": {
-     "duties": 0.635,
-     "covered": 2.59,
-     "trade": 34.8
+     "duties": 0.596,
+     "covered": 2.33,
+     "trade": 32.6
     },
     "aerospace": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 14.0
+     "trade": 13.9
     },
     "machinery": {
-     "duties": 0.602,
-     "covered": 2.49,
-     "trade": 9.25
+     "duties": 0.564,
+     "covered": 2.24,
+     "trade": 8.28
     },
     "autos": {
      "duties": 0.00147,
      "covered": 0.00587,
-     "trade": 1.84
+     "trade": 1.63
     },
     "electronics": {
-     "duties": 0.0312,
-     "covered": 0.0898,
-     "trade": 8.91
+     "duties": 0.0305,
+     "covered": 0.0866,
+     "trade": 8.7
     },
     "mfgother": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.831
+     "trade": 0.105
     },
     "forest": {
-     "duties": 0.0133,
-     "covered": 0.0269,
-     "trade": 5.63
+     "duties": 0.0132,
+     "covered": 0.0267,
+     "trade": 5.37
     },
     "lumber": {
      "duties": 0.00012,
@@ -1223,42 +1223,42 @@
     "woodprod": {
      "duties": 0.0092,
      "covered": 0.0184,
-     "trade": 1.33
+     "trade": 1.07
     },
     "paper": {
-     "duties": 0.00401,
-     "covered": 0.00804,
-     "trade": 0.0263
+     "duties": 0.00392,
+     "covered": 0.00787,
+     "trade": 0.0259
     },
     "metals": {
-     "duties": 1.19,
-     "covered": 2.47,
-     "trade": 640.0
+     "duties": 1.17,
+     "covered": 2.38,
+     "trade": 558.0
     },
     "steel": {
-     "duties": 1.15,
-     "covered": 2.36,
-     "trade": 2.36
+     "duties": 1.13,
+     "covered": 2.27,
+     "trade": 2.28
     },
     "aluminum": {
-     "duties": 0.0186,
-     "covered": 0.0372,
-     "trade": 0.0526
+     "duties": 0.0162,
+     "covered": 0.0325,
+     "trade": 0.0481
     },
     "critmin": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 637.0
+     "trade": 556.0
     },
     "metalsother": {
-     "duties": 0.0235,
-     "covered": 0.0782,
-     "trade": 0.363
+     "duties": 0.0233,
+     "covered": 0.0774,
+     "trade": 0.362
     },
     "chem": {
-     "duties": 0.00817,
-     "covered": 0.0163,
-     "trade": 0.999
+     "duties": 0.00824,
+     "covered": 0.0165,
+     "trade": 0.881
     },
     "fertilizer": {
      "duties": 0.0,
@@ -1268,40 +1268,40 @@
     "plastics": {
      "duties": 0.0081,
      "covered": 0.0162,
-     "trade": 0.42
+     "trade": 0.397
     },
     "chemicals": {
-     "duties": 6.35e-05,
-     "covered": 0.000127,
-     "trade": 0.501
+     "duties": 0.000134,
+     "covered": 0.000268,
+     "trade": 0.406
     },
     "other": {
-     "duties": 0.033,
-     "covered": 0.066,
-     "trade": 1.12
+     "duties": 0.011,
+     "covered": 0.0219,
+     "trade": 1.04
     },
     "consumer": {
-     "duties": 0.033,
-     "covered": 0.066,
-     "trade": 0.65
+     "duties": 0.011,
+     "covered": 0.0219,
+     "trade": 0.568
     },
     "special": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.474
+     "trade": 0.472
     }
    },
    "byMeasure": {
-    "ca-counter-2026": 0.717,
-    "ca-counter-metals": 1.16
+    "ca-counter-2026": 0.655,
+    "ca-counter-metals": 1.14
    },
    "byPartner": {
-    "BC": 0.346,
-    "AB": 0.0314,
+    "BC": 0.342,
+    "AB": 0.0308,
     "SK": 0.294,
-    "YT": 1.06,
+    "YT": 0.98,
     "NT": 0.00192,
-    "other": 0.149
+    "other": 0.147
    },
    "top": [
     {
@@ -1314,9 +1314,9 @@
     {
      "hs4": "8431",
      "name": "Machinery parts",
-     "covered": 2.41,
-     "duties": 0.57,
-     "rate": 0.236
+     "covered": 2.16,
+     "duties": 0.532,
+     "rate": 0.246
     },
     {
      "hs4": "7208",
@@ -1333,31 +1333,31 @@
      "rate": 0.5
     },
     {
-     "hs4": "7322",
-     "name": "Steel radiators & air heaters",
-     "covered": 0.1,
-     "duties": 0.025,
-     "rate": 0.25
-    },
-    {
-     "hs4": "9405",
-     "name": "Lighting fixtures",
-     "covered": 0.0435,
-     "duties": 0.0218,
+     "hs4": "7308",
+     "name": "Steel structures",
+     "covered": 0.0404,
+     "duties": 0.0202,
      "rate": 0.5
     },
     {
      "hs4": "7318",
      "name": "Steel screws, bolts & nuts",
-     "covered": 0.0415,
-     "duties": 0.0208,
+     "covered": 0.0397,
+     "duties": 0.0198,
      "rate": 0.5
     },
     {
-     "hs4": "7308",
-     "name": "Steel structures",
-     "covered": 0.0404,
-     "duties": 0.0202,
+     "hs4": "7310",
+     "name": "Tanks etc, nov 300 liter capacity, iron or…",
+     "covered": 0.0394,
+     "duties": 0.0197,
+     "rate": 0.5
+    },
+    {
+     "hs4": "8517",
+     "name": "Phones & network gear",
+     "covered": 0.0352,
+     "duties": 0.0176,
      "rate": 0.5
     }
    ]
@@ -1366,251 +1366,251 @@
    "name": "British Columbia",
    "scopes": {
     "all": {
-     "duties": 725.0,
-     "covered": 1860.0,
-     "trade": 18500.0
+     "duties": 702.0,
+     "covered": 1810.0,
+     "trade": 18400.0
     },
     "ag": {
-     "duties": 36.1,
-     "covered": 77.3,
+     "duties": 34.6,
+     "covered": 74.0,
      "trade": 3770.0
     },
     "livestock": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 135.0
+     "trade": 122.0
     },
     "grains": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 251.0
+     "trade": 253.0
     },
     "produce": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 1600.0
+     "trade": 1610.0
     },
     "seafood": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 379.0
+     "trade": 376.0
     },
     "dairy": {
-     "duties": 21.6,
-     "covered": 48.3,
-     "trade": 97.6
+     "duties": 20.8,
+     "covered": 46.5,
+     "trade": 98.4
     },
     "beverages": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 243.0
+     "trade": 242.0
     },
     "agother": {
-     "duties": 14.5,
-     "covered": 29.0,
+     "duties": 13.7,
+     "covered": 27.4,
      "trade": 1070.0
     },
     "energy": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 1640.0
+     "trade": 1630.0
     },
     "crude": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 1320.0
+     "trade": 1310.0
     },
     "natgas": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 19.4
+     "trade": 20.9
     },
     "electricity": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 233.0
+     "trade": 222.0
     },
     "energyother": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 69.6
+     "trade": 74.7
     },
     "mfg": {
-     "duties": 149.0,
-     "covered": 591.0,
-     "trade": 6420.0
+     "duties": 144.0,
+     "covered": 579.0,
+     "trade": 6390.0
     },
     "aerospace": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 1470.0
+     "trade": 1480.0
     },
     "machinery": {
-     "duties": 69.8,
-     "covered": 363.0,
+     "duties": 70.0,
+     "covered": 365.0,
      "trade": 2140.0
     },
     "autos": {
-     "duties": 14.1,
-     "covered": 52.3,
-     "trade": 876.0
+     "duties": 13.0,
+     "covered": 48.2,
+     "trade": 860.0
     },
     "electronics": {
-     "duties": 59.5,
-     "covered": 151.0,
-     "trade": 1690.0
+     "duties": 54.4,
+     "covered": 141.0,
+     "trade": 1670.0
     },
     "mfgother": {
-     "duties": 6.09,
-     "covered": 24.3,
-     "trade": 237.0
+     "duties": 6.27,
+     "covered": 25.1,
+     "trade": 236.0
     },
     "forest": {
-     "duties": 181.0,
-     "covered": 431.0,
-     "trade": 1240.0
+     "duties": 172.0,
+     "covered": 412.0,
+     "trade": 1210.0
     },
     "lumber": {
-     "duties": 14.0,
-     "covered": 56.1,
-     "trade": 86.9
+     "duties": 13.3,
+     "covered": 53.3,
+     "trade": 83.7
     },
     "woodprod": {
-     "duties": 64.4,
-     "covered": 140.0,
-     "trade": 493.0
+     "duties": 59.6,
+     "covered": 130.0,
+     "trade": 475.0
     },
     "paper": {
-     "duties": 103.0,
-     "covered": 235.0,
-     "trade": 657.0
+     "duties": 99.6,
+     "covered": 228.0,
+     "trade": 652.0
     },
     "metals": {
-     "duties": 257.0,
-     "covered": 543.0,
-     "trade": 2750.0
+     "duties": 252.0,
+     "covered": 531.0,
+     "trade": 2660.0
     },
     "steel": {
-     "duties": 180.0,
-     "covered": 375.0,
-     "trade": 403.0
+     "duties": 175.0,
+     "covered": 364.0,
+     "trade": 391.0
     },
     "aluminum": {
-     "duties": 58.2,
+     "duties": 58.4,
      "covered": 117.0,
-     "trade": 263.0
+     "trade": 266.0
     },
     "critmin": {
-     "duties": 0.0746,
-     "covered": 0.149,
-     "trade": 1450.0
+     "duties": 0.0712,
+     "covered": 0.142,
+     "trade": 1370.0
     },
     "metalsother": {
-     "duties": 18.8,
-     "covered": 50.4,
-     "trade": 630.0
+     "duties": 18.0,
+     "covered": 48.6,
+     "trade": 627.0
     },
     "chem": {
-     "duties": 60.5,
-     "covered": 121.0,
+     "duties": 60.9,
+     "covered": 122.0,
      "trade": 2010.0
     },
     "fertilizer": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 28.8
+     "trade": 29.2
     },
     "plastics": {
-     "duties": 24.5,
-     "covered": 49.0,
-     "trade": 949.0
+     "duties": 24.4,
+     "covered": 48.8,
+     "trade": 950.0
     },
     "chemicals": {
-     "duties": 36.0,
-     "covered": 72.1,
+     "duties": 36.5,
+     "covered": 73.1,
      "trade": 1030.0
     },
     "other": {
-     "duties": 40.4,
-     "covered": 93.5,
+     "duties": 39.0,
+     "covered": 90.4,
      "trade": 677.0
     },
     "consumer": {
-     "duties": 40.4,
-     "covered": 93.5,
-     "trade": 476.0
+     "duties": 39.0,
+     "covered": 90.4,
+     "trade": 477.0
     },
     "special": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 201.0
+     "trade": 200.0
     }
    },
    "byMeasure": {
-    "ca-counter-2026": 492.0,
-    "ca-counter-metals": 233.0
+    "ca-counter-2026": 474.0,
+    "ca-counter-metals": 228.0
    },
    "byPartner": {
-    "WA": 168.0,
-    "OR": 77.6,
-    "ID": 10.1,
-    "MT": 0.848,
-    "AK": 0.346,
-    "other": 468.0
+    "WA": 160.0,
+    "OR": 74.4,
+    "ID": 9.23,
+    "MT": 0.771,
+    "AK": 0.342,
+    "other": 458.0
    },
    "top": [
     {
      "hs4": "4819",
      "name": "Cartons & boxes",
-     "covered": 114.0,
-     "duties": 57.2,
+     "covered": 111.0,
+     "duties": 55.6,
      "rate": 0.5
     },
     {
      "hs4": "8517",
      "name": "Phones & network gear",
-     "covered": 85.3,
-     "duties": 42.7,
+     "covered": 75.3,
+     "duties": 37.7,
      "rate": 0.5
     },
     {
      "hs4": "4412",
      "name": "Plywood",
-     "covered": 74.4,
-     "duties": 37.2,
+     "covered": 65.6,
+     "duties": 32.8,
      "rate": 0.5
     },
     {
      "hs4": "7318",
      "name": "Steel screws, bolts & nuts",
-     "covered": 64.0,
-     "duties": 32.0,
+     "covered": 63.6,
+     "duties": 31.8,
      "rate": 0.5
     },
     {
      "hs4": "8431",
      "name": "Machinery parts",
-     "covered": 180.0,
-     "duties": 29.4,
-     "rate": 0.163
+     "covered": 173.0,
+     "duties": 28.1,
+     "rate": 0.162
     },
     {
      "hs4": "7308",
      "name": "Steel structures",
-     "covered": 51.3,
-     "duties": 25.6,
+     "covered": 49.6,
+     "duties": 24.8,
      "rate": 0.5
     },
     {
      "hs4": "9403",
      "name": "Furniture",
-     "covered": 43.3,
-     "duties": 19.6,
-     "rate": 0.451
+     "covered": 43.1,
+     "duties": 19.4,
+     "rate": 0.449
     },
     {
-     "hs4": "0404",
-     "name": "Whey",
+     "hs4": "3502",
+     "name": "Egg & milk proteins (albumins)",
      "covered": 37.1,
      "duties": 18.6,
      "rate": 0.5
@@ -1621,29 +1621,29 @@
    "name": "Alberta",
    "scopes": {
     "all": {
-     "duties": 342.0,
-     "covered": 947.0,
-     "trade": 13300.0
+     "duties": 333.0,
+     "covered": 917.0,
+     "trade": 13400.0
     },
     "ag": {
      "duties": 2.97,
-     "covered": 6.81,
-     "trade": 2800.0
+     "covered": 7.03,
+     "trade": 2840.0
     },
     "livestock": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 829.0
+     "trade": 853.0
     },
     "grains": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 196.0
+     "trade": 205.0
     },
     "produce": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 614.0
+     "trade": 610.0
     },
     "seafood": {
      "duties": 0.0,
@@ -1651,223 +1651,223 @@
      "trade": 1.26
     },
     "dairy": {
-     "duties": 1.05,
-     "covered": 2.95,
-     "trade": 5.44
+     "duties": 1.12,
+     "covered": 3.33,
+     "trade": 5.72
     },
     "beverages": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 564.0
+     "trade": 577.0
     },
     "agother": {
-     "duties": 1.93,
-     "covered": 3.86,
-     "trade": 587.0
+     "duties": 1.85,
+     "covered": 3.7,
+     "trade": 586.0
     },
     "energy": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 2430.0
+     "trade": 2500.0
     },
     "crude": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 2370.0
+     "trade": 2440.0
     },
     "natgas": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 22.3
+     "trade": 33.6
     },
     "electricity": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 2.71
+     "trade": 2.58
     },
     "energyother": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 30.0
+     "trade": 29.0
     },
     "mfg": {
-     "duties": 134.0,
-     "covered": 501.0,
-     "trade": 4240.0
+     "duties": 129.0,
+     "covered": 479.0,
+     "trade": 4220.0
     },
     "aerospace": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 686.0
+     "trade": 665.0
     },
     "machinery": {
-     "duties": 58.0,
-     "covered": 260.0,
+     "duties": 56.5,
+     "covered": 253.0,
      "trade": 1660.0
     },
     "autos": {
-     "duties": 16.3,
-     "covered": 64.5,
-     "trade": 480.0
+     "duties": 15.4,
+     "covered": 60.8,
+     "trade": 477.0
     },
     "electronics": {
-     "duties": 50.4,
-     "covered": 138.0,
-     "trade": 1200.0
+     "duties": 49.3,
+     "covered": 135.0,
+     "trade": 1220.0
     },
     "mfgother": {
-     "duties": 9.72,
-     "covered": 38.9,
-     "trade": 211.0
+     "duties": 7.52,
+     "covered": 30.1,
+     "trade": 201.0
     },
     "forest": {
-     "duties": 28.8,
-     "covered": 65.8,
-     "trade": 274.0
+     "duties": 28.4,
+     "covered": 64.7,
+     "trade": 271.0
     },
     "lumber": {
      "duties": 0.106,
      "covered": 0.422,
-     "trade": 11.2
+     "trade": 11.4
     },
     "woodprod": {
-     "duties": 11.6,
-     "covered": 27.8,
-     "trade": 98.6
+     "duties": 11.7,
+     "covered": 28.0,
+     "trade": 100.0
     },
     "paper": {
-     "duties": 17.1,
-     "covered": 37.6,
-     "trade": 164.0
+     "duties": 16.6,
+     "covered": 36.3,
+     "trade": 159.0
     },
     "metals": {
-     "duties": 128.0,
-     "covered": 276.0,
-     "trade": 825.0
+     "duties": 126.0,
+     "covered": 272.0,
+     "trade": 818.0
     },
     "steel": {
-     "duties": 94.3,
-     "covered": 200.0,
-     "trade": 212.0
+     "duties": 93.6,
+     "covered": 198.0,
+     "trade": 210.0
     },
     "aluminum": {
-     "duties": 16.9,
-     "covered": 34.1,
-     "trade": 42.9
+     "duties": 16.8,
+     "covered": 33.8,
+     "trade": 43.8
     },
     "critmin": {
-     "duties": 0.203,
-     "covered": 0.406,
-     "trade": 213.0
+     "duties": 0.151,
+     "covered": 0.302,
+     "trade": 204.0
     },
     "metalsother": {
-     "duties": 16.7,
-     "covered": 41.2,
-     "trade": 357.0
+     "duties": 16.0,
+     "covered": 39.9,
+     "trade": 360.0
     },
     "chem": {
-     "duties": 36.7,
-     "covered": 73.4,
-     "trade": 2330.0
+     "duties": 35.7,
+     "covered": 71.5,
+     "trade": 2340.0
     },
     "fertilizer": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 276.0
+     "trade": 281.0
     },
     "plastics": {
      "duties": 18.7,
      "covered": 37.4,
-     "trade": 759.0
+     "trade": 752.0
     },
     "chemicals": {
-     "duties": 18.0,
-     "covered": 36.0,
-     "trade": 1300.0
+     "duties": 17.1,
+     "covered": 34.1,
+     "trade": 1310.0
     },
     "other": {
-     "duties": 11.4,
-     "covered": 23.6,
-     "trade": 430.0
+     "duties": 11.1,
+     "covered": 23.1,
+     "trade": 431.0
     },
     "consumer": {
-     "duties": 11.4,
-     "covered": 23.6,
+     "duties": 11.1,
+     "covered": 23.1,
      "trade": 221.0
     },
     "special": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 209.0
+     "trade": 210.0
     }
    },
    "byMeasure": {
-    "ca-counter-2026": 232.0,
-    "ca-counter-metals": 110.0
+    "ca-counter-2026": 224.0,
+    "ca-counter-metals": 109.0
    },
    "byPartner": {
-    "WA": 6.16,
-    "OR": 5.68,
-    "ID": 4.42,
-    "MT": 2.18,
-    "AK": 0.0314,
-    "other": 324.0
+    "WA": 5.96,
+    "OR": 5.38,
+    "ID": 4.23,
+    "MT": 2.13,
+    "AK": 0.0308,
+    "other": 316.0
    },
    "top": [
     {
      "hs4": "8517",
      "name": "Phones & network gear",
-     "covered": 63.0,
-     "duties": 31.5,
+     "covered": 61.5,
+     "duties": 30.8,
+     "rate": 0.5
+    },
+    {
+     "hs4": "7318",
+     "name": "Steel screws, bolts & nuts",
+     "covered": 38.8,
+     "duties": 19.4,
      "rate": 0.5
     },
     {
      "hs4": "8413",
      "name": "Pumps",
-     "covered": 82.3,
-     "duties": 20.6,
+     "covered": 77.2,
+     "duties": 19.3,
      "rate": 0.25
-    },
-    {
-     "hs4": "7318",
-     "name": "Steel screws, bolts & nuts",
-     "covered": 39.0,
-     "duties": 19.5,
-     "rate": 0.5
     },
     {
      "hs4": "8431",
      "name": "Machinery parts",
-     "covered": 84.5,
-     "duties": 16.4,
+     "covered": 81.7,
+     "duties": 15.9,
      "rate": 0.195
     },
     {
      "hs4": "8716",
      "name": "Trailers",
-     "covered": 63.9,
-     "duties": 16.0,
+     "covered": 60.2,
+     "duties": 15.1,
      "rate": 0.25
     },
     {
      "hs4": "7307",
      "name": "Steel pipe fittings",
-     "covered": 27.4,
-     "duties": 13.7,
+     "covered": 27.3,
+     "duties": 13.6,
      "rate": 0.5
     },
     {
      "hs4": "3923",
      "name": "Plastic packaging",
-     "covered": 25.5,
+     "covered": 25.6,
      "duties": 12.8,
      "rate": 0.5
     },
     {
      "hs4": "8544",
      "name": "Wire & cable",
-     "covered": 47.3,
-     "duties": 11.8,
+     "covered": 46.6,
+     "duties": 11.6,
      "rate": 0.25
     }
    ]
@@ -1876,64 +1876,64 @@
    "name": "Saskatchewan",
    "scopes": {
     "all": {
-     "duties": 325.0,
-     "covered": 983.0,
-     "trade": 11200.0
+     "duties": 324.0,
+     "covered": 977.0,
+     "trade": 11400.0
     },
     "ag": {
-     "duties": 4.47,
-     "covered": 10.6,
-     "trade": 957.0
+     "duties": 4.42,
+     "covered": 10.4,
+     "trade": 973.0
     },
     "livestock": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 231.0
+     "trade": 237.0
     },
     "grains": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 206.0
+     "trade": 204.0
     },
     "produce": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 51.8
+     "trade": 52.8
     },
     "seafood": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.473
+     "trade": 0.524
     },
     "dairy": {
-     "duties": 2.58,
-     "covered": 6.8,
-     "trade": 15.5
+     "duties": 2.51,
+     "covered": 6.56,
+     "trade": 15.0
     },
     "beverages": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 29.9
+     "trade": 31.6
     },
     "agother": {
-     "duties": 1.89,
-     "covered": 3.78,
-     "trade": 422.0
+     "duties": 1.91,
+     "covered": 3.82,
+     "trade": 433.0
     },
     "energy": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 2460.0
+     "trade": 2620.0
     },
     "crude": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 2370.0
+     "trade": 2520.0
     },
     "natgas": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 79.4
+     "trade": 84.0
     },
     "electricity": {
      "duties": 0.0,
@@ -1943,187 +1943,187 @@
     "energyother": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 11.4
+     "trade": 11.3
     },
     "mfg": {
-     "duties": 121.0,
-     "covered": 541.0,
-     "trade": 5230.0
+     "duties": 123.0,
+     "covered": 545.0,
+     "trade": 5260.0
     },
     "aerospace": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 352.0
+     "trade": 345.0
     },
     "machinery": {
      "duties": 91.1,
-     "covered": 436.0,
-     "trade": 2930.0
+     "covered": 437.0,
+     "trade": 2900.0
     },
     "autos": {
-     "duties": 13.4,
-     "covered": 51.6,
-     "trade": 1180.0
+     "duties": 12.4,
+     "covered": 47.6,
+     "trade": 1160.0
     },
     "electronics": {
-     "duties": 13.9,
-     "covered": 42.3,
-     "trade": 610.0
+     "duties": 17.3,
+     "covered": 49.9,
+     "trade": 678.0
     },
     "mfgother": {
-     "duties": 2.77,
-     "covered": 11.1,
-     "trade": 156.0
+     "duties": 2.64,
+     "covered": 10.6,
+     "trade": 165.0
     },
     "forest": {
-     "duties": 23.0,
-     "covered": 55.5,
-     "trade": 159.0
+     "duties": 22.4,
+     "covered": 53.9,
+     "trade": 158.0
     },
     "lumber": {
-     "duties": 0.046,
-     "covered": 0.184,
-     "trade": 1.14
+     "duties": 0.0563,
+     "covered": 0.225,
+     "trade": 1.09
     },
     "woodprod": {
-     "duties": 12.4,
-     "covered": 31.5,
-     "trade": 67.8
+     "duties": 12.0,
+     "covered": 30.3,
+     "trade": 66.6
     },
     "paper": {
-     "duties": 10.6,
-     "covered": 23.9,
-     "trade": 89.7
+     "duties": 10.4,
+     "covered": 23.4,
+     "trade": 90.4
     },
     "metals": {
-     "duties": 155.0,
-     "covered": 330.0,
-     "trade": 528.0
+     "duties": 152.0,
+     "covered": 325.0,
+     "trade": 521.0
     },
     "steel": {
-     "duties": 137.0,
-     "covered": 292.0,
-     "trade": 318.0
+     "duties": 134.0,
+     "covered": 286.0,
+     "trade": 314.0
     },
     "aluminum": {
-     "duties": 14.8,
-     "covered": 29.9,
-     "trade": 42.0
+     "duties": 15.1,
+     "covered": 30.5,
+     "trade": 43.0
     },
     "critmin": {
      "duties": 0.105,
-     "covered": 0.21,
-     "trade": 22.4
+     "covered": 0.209,
+     "trade": 21.1
     },
     "metalsother": {
-     "duties": 2.95,
-     "covered": 8.36,
-     "trade": 146.0
+     "duties": 3.0,
+     "covered": 8.6,
+     "trade": 144.0
     },
     "chem": {
-     "duties": 12.5,
-     "covered": 25.0,
+     "duties": 11.9,
+     "covered": 23.8,
      "trade": 1740.0
     },
     "fertilizer": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 286.0
+     "trade": 307.0
     },
     "plastics": {
-     "duties": 6.97,
-     "covered": 13.9,
-     "trade": 514.0
+     "duties": 6.59,
+     "covered": 13.2,
+     "trade": 516.0
     },
     "chemicals": {
-     "duties": 5.55,
-     "covered": 11.1,
-     "trade": 936.0
+     "duties": 5.31,
+     "covered": 10.6,
+     "trade": 918.0
     },
     "other": {
-     "duties": 9.55,
-     "covered": 20.5,
-     "trade": 123.0
+     "duties": 8.96,
+     "covered": 18.9,
+     "trade": 122.0
     },
     "consumer": {
-     "duties": 9.55,
-     "covered": 20.5,
-     "trade": 109.0
+     "duties": 8.96,
+     "covered": 18.9,
+     "trade": 107.0
     },
     "special": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 14.2
+     "trade": 14.7
     }
    },
    "byMeasure": {
-    "ca-counter-2026": 174.0,
-    "ca-counter-metals": 151.0
+    "ca-counter-2026": 175.0,
+    "ca-counter-metals": 149.0
    },
    "byPartner": {
-    "WA": 0.636,
-    "OR": 0.228,
-    "ID": 0.294,
-    "MT": 0.266,
+    "WA": 0.645,
+    "OR": 0.223,
+    "ID": 0.282,
+    "MT": 0.281,
     "AK": 0.294,
-    "other": 324.0
+    "other": 322.0
    },
    "top": [
     {
      "hs4": "8413",
      "name": "Pumps",
-     "covered": 118.0,
-     "duties": 29.5,
+     "covered": 112.0,
+     "duties": 28.1,
+     "rate": 0.25
+    },
+    {
+     "hs4": "7306",
+     "name": "Steel tubes",
+     "covered": 36.0,
+     "duties": 18.0,
+     "rate": 0.5
+    },
+    {
+     "hs4": "8414",
+     "name": "Compressors & fans",
+     "covered": 70.8,
+     "duties": 17.7,
      "rate": 0.25
     },
     {
      "hs4": "8431",
      "name": "Machinery parts",
      "covered": 100.0,
-     "duties": 17.8,
-     "rate": 0.177
-    },
-    {
-     "hs4": "7306",
-     "name": "Steel tubes",
-     "covered": 35.3,
-     "duties": 17.6,
-     "rate": 0.5
+     "duties": 17.7,
+     "rate": 0.176
     },
     {
      "hs4": "8433",
      "name": "Harvesting machinery",
-     "covered": 103.0,
-     "duties": 17.6,
-     "rate": 0.171
+     "covered": 101.0,
+     "duties": 17.2,
+     "rate": 0.17
     },
     {
      "hs4": "7308",
      "name": "Steel structures",
-     "covered": 33.9,
-     "duties": 16.9,
+     "covered": 32.9,
+     "duties": 16.4,
      "rate": 0.5
-    },
-    {
-     "hs4": "8414",
-     "name": "Compressors & fans",
-     "covered": 63.3,
-     "duties": 15.8,
-     "rate": 0.25
     },
     {
      "hs4": "7307",
      "name": "Steel pipe fittings",
-     "covered": 27.6,
-     "duties": 13.8,
+     "covered": 29.8,
+     "duties": 14.9,
      "rate": 0.5
     },
     {
-     "hs4": "8716",
-     "name": "Trailers",
-     "covered": 49.5,
-     "duties": 12.4,
-     "rate": 0.25
+     "hs4": "7326",
+     "name": "Steel articles",
+     "covered": 24.3,
+     "duties": 12.2,
+     "rate": 0.5
     }
    ]
   },
@@ -2131,14 +2131,14 @@
    "name": "Yukon",
    "scopes": {
     "all": {
-     "duties": 1.17,
-     "covered": 3.73,
-     "trade": 50.6
+     "duties": 1.1,
+     "covered": 3.36,
+     "trade": 49.4
     },
     "ag": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 20.4
+     "trade": 19.9
     },
     "livestock": {
      "duties": 0.0,
@@ -2158,7 +2158,7 @@
     "seafood": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 20.2
+     "trade": 19.7
     },
     "dairy": {
      "duties": 0.0,
@@ -2168,22 +2168,22 @@
     "beverages": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 6e-05
+     "trade": 0.0
     },
     "agother": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.113
+     "trade": 0.18
     },
     "energy": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.0102
+     "trade": 0.000679
     },
     "crude": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.0101
+     "trade": 0.000679
     },
     "natgas": {
      "duties": 0.0,
@@ -2198,12 +2198,12 @@
     "energyother": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.0001
+     "trade": 0.0
     },
     "mfg": {
-     "duties": 0.609,
-     "covered": 2.53,
-     "trade": 28.2
+     "duties": 0.573,
+     "covered": 2.29,
+     "trade": 27.7
     },
     "aerospace": {
      "duties": 0.0,
@@ -2211,19 +2211,19 @@
      "trade": 12.9
     },
     "machinery": {
-     "duties": 0.585,
-     "covered": 2.47,
-     "trade": 7.85
+     "duties": 0.549,
+     "covered": 2.23,
+     "trade": 7.58
     },
     "autos": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 1.67
+     "trade": 1.47
     },
     "electronics": {
      "duties": 0.0245,
      "covered": 0.0668,
-     "trade": 5.79
+     "trade": 5.73
     },
     "mfgother": {
      "duties": 0.0,
@@ -2233,7 +2233,7 @@
     "forest": {
      "duties": 0.00303,
      "covered": 0.00606,
-     "trade": 0.0117
+     "trade": 0.0113
     },
     "lumber": {
      "duties": 0.0,
@@ -2243,7 +2243,7 @@
     "woodprod": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.00552
+     "trade": 0.00516
     },
     "paper": {
      "duties": 0.00303,
@@ -2251,19 +2251,19 @@
      "trade": 0.00616
     },
     "metals": {
-     "duties": 0.538,
-     "covered": 1.14,
-     "trade": 1.34
+     "duties": 0.517,
+     "covered": 1.05,
+     "trade": 1.26
     },
     "steel": {
-     "duties": 0.512,
-     "covered": 1.07,
-     "trade": 1.08
+     "duties": 0.492,
+     "covered": 0.994,
+     "trade": 1.0
     },
     "aluminum": {
-     "duties": 0.0146,
-     "covered": 0.0293,
-     "trade": 0.04
+     "duties": 0.0132,
+     "covered": 0.0264,
+     "trade": 0.0371
     },
     "critmin": {
      "duties": 0.0,
@@ -2273,12 +2273,12 @@
     "metalsother": {
      "duties": 0.0113,
      "covered": 0.0337,
-     "trade": 0.206
+     "trade": 0.205
     },
     "chem": {
      "duties": 0.000138,
      "covered": 0.000276,
-     "trade": 0.486
+     "trade": 0.374
     },
     "fertilizer": {
      "duties": 0.0,
@@ -2288,22 +2288,22 @@
     "plastics": {
      "duties": 0.000138,
      "covered": 0.000276,
-     "trade": 0.0805
+     "trade": 0.0584
     },
     "chemicals": {
      "duties": 0.0,
      "covered": 0.0,
-     "trade": 0.384
+     "trade": 0.294
     },
     "other": {
-     "duties": 0.0244,
-     "covered": 0.0488,
-     "trade": 0.134
+     "duties": 0.00396,
+     "covered": 0.00791,
+     "trade": 0.0936
     },
     "consumer": {
-     "duties": 0.0244,
-     "covered": 0.0488,
-     "trade": 0.096
+     "duties": 0.00396,
+     "covered": 0.00791,
+     "trade": 0.0552
     },
     "special": {
      "duties": 0.0,
@@ -2312,24 +2312,24 @@
     }
    },
    "byMeasure": {
-    "ca-counter-2026": 0.649,
-    "ca-counter-metals": 0.525
+    "ca-counter-2026": 0.593,
+    "ca-counter-metals": 0.504
    },
    "byPartner": {
     "WA": 1.54e-05,
     "OR": 0.0,
     "ID": 0.0,
     "MT": 0.0,
-    "AK": 1.06,
-    "other": 0.114
+    "AK": 0.98,
+    "other": 0.116
    },
    "top": [
     {
      "hs4": "8431",
      "name": "Machinery parts",
-     "covered": 2.45,
-     "duties": 0.581,
-     "rate": 0.237
+     "covered": 2.21,
+     "duties": 0.544,
+     "rate": 0.247
     },
     {
      "hs4": "7208",
@@ -2343,20 +2343,6 @@
      "name": "Steel angles, shapes & sections",
      "covered": 0.376,
      "duties": 0.188,
-     "rate": 0.5
-    },
-    {
-     "hs4": "7322",
-     "name": "Steel radiators & air heaters",
-     "covered": 0.0936,
-     "duties": 0.0234,
-     "rate": 0.25
-    },
-    {
-     "hs4": "9405",
-     "name": "Lighting fixtures",
-     "covered": 0.0466,
-     "duties": 0.0233,
      "rate": 0.5
     },
     {
@@ -2379,6 +2365,20 @@
      "covered": 0.0334,
      "duties": 0.0167,
      "rate": 0.5
+    },
+    {
+     "hs4": "8517",
+     "name": "Phones & network gear",
+     "covered": 0.0311,
+     "duties": 0.0156,
+     "rate": 0.5
+    },
+    {
+     "hs4": "8544",
+     "name": "Wire & cable",
+     "covered": 0.0325,
+     "duties": 0.00814,
+     "rate": 0.25
     }
    ]
   },
@@ -2607,7 +2607,7 @@
   {
    "name": "Every listed item is an 8-digit Canadian tariff item with a rate between 0 and 100%",
    "passed": true,
-   "detail": "629 items in force on 2026-12-08"
+   "detail": "629 items in force on 2026-12-09"
   },
   {
    "name": "Each list's imports are within 10% of the value the government announced",
@@ -2617,7 +2617,7 @@
   {
    "name": "The trade data covers the dashboard's last 12 months",
    "passed": true,
-   "detail": "2025-10 to 2026-09"
+   "detail": "2025-11 to 2026-10"
   },
   {
    "name": "No item pays more than 50% of its value",
