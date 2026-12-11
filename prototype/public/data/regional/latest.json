@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "version": "5ad2c92b0d762fadaa23",
- "generatedAt": "2026-12-09T10:32:05Z",
+ "version": "f5924c417fdde105c663",
+ "generatedAt": "2026-12-11T07:11:57Z",
  "files": {
-  "dataset.json": "5ad2c92b0d762fadaa238f6e6515766ed6a9efbfe5a70307f01f8324dfcac597"
+  "dataset.json": "f5924c417fdde105c663f90b9acd8a86b7ea6ea2035ba3bf49e67d8ce12c545a"
  },
  "quality": {
   "passed": true,
@@ -51,7 +51,7 @@
    {
     "name": "Every complete month has daily counts for every day",
     "passed": true,
-    "detail": "Daily data through 2026-10-31"
+    "detail": "Daily data through 2026-11-30"
    },
    {
     "name": "Latest gas imports present at Sumas and Eastport",
