@@ -1,4 +1,5 @@
 import { SiteHeader } from '../components/SiteHeader'
+import { CreditLine } from '../components/CreditLine'
 import { updatedLine } from '../data'
 
 const GROUPS: { title: string; terms: [string, string][] }[] = [
@@ -84,6 +85,9 @@ export function Glossary() {
           </section>
         ))}
       </main>
+      <footer className="site-foot">
+        <CreditLine />
+      </footer>
     </div>
   )
 }

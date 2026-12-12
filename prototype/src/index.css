@@ -109,6 +109,15 @@ select {
   font-size: 13px;
 }
 
+.site-tagline-credit {
+  font-size: 12px;
+}
+
+.site-tagline-credit a {
+  color: inherit;
+  text-decoration: none;
+}
+
 .site-badges {
   display: flex;
   gap: 6px;
@@ -141,6 +150,24 @@ select {
 
 .site-foot p {
   margin: 0 0 4px;
+}
+
+.site-credit {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+}
+
+.site-credit a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Pages whose footer is only the credit already have the footer's top line. */
+.site-foot > .site-credit:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
 }
 
 .source-list {

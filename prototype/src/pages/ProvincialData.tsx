@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { ChartCard } from '../components/ChartCard'
 import { SiteHeader } from '../components/SiteHeader'
+import { CreditLine } from '../components/CreditLine'
 import { data as site, fxMonthly, trade } from '../data'
 import { cadToUsdM, loadProvincial, monthlySelection, selectionCsv, type ProvincialBundle } from '../data/provincial'
 import { isStatePlace } from '../data/regional'
@@ -46,7 +47,8 @@ export function ProvincialData() {
     <footer className="site-foot"><p>Canadian figures adapted from Statistics Canada; this does not constitute an endorsement by
       Statistics Canada of this product. U.S. figures: Census Bureau, Bureau of Transportation Statistics, EIA, BLS and BEA (public domain). Canada Energy Regulator data:
       Open Government Licence – Canada.</p>
-      <p><Link to="/">Return to the PNWER dashboard</Link></p></footer>
+      <p><Link to="/">Return to the PNWER dashboard</Link></p>
+      <CreditLine /></footer>
   </div>
 }
 

@@ -1,6 +1,6 @@
 # PNWER Trade & Tariffs
 
-Experience Expo project with **PNWER (Pacific NorthWest Economic Region)**. It looks at how U.S.–Canada trade, tariffs and the USMCA affect PNWER's 10 jurisdictions:
+A Northeastern University, Seattle student project with **PNWER (Pacific NorthWest Economic Region)**. It looks at how U.S.–Canada trade, tariffs and the USMCA affect PNWER's 10 jurisdictions:
 - **U.S. states:** Washington, Oregon, Idaho, Montana, Alaska
 - **Canadian provinces and territories:** British Columbia, Alberta, Saskatchewan, Yukon, Northwest Territories
 
@@ -160,5 +160,6 @@ More detail is in [prototype/README.md](prototype/README.md).
 
 ## Credits
 
+- Built by the **Money Movers** team at [Northeastern University, Seattle](https://seattle.northeastern.edu/) for PNWER: Vatsal Patel, Neerkamal Jaswal, Busra Engin, Yifan Qian, Ziyuan Ouyang and Chengyu Wen.
 - Map shapes come from [Natural Earth](https://www.naturalearthdata.com/) (public domain).
 - The layout of the fact sheets was inspired by the Government of Canada's state trade fact sheets.

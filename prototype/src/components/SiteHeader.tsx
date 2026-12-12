@@ -1,5 +1,5 @@
 import { Link, NavLink } from 'react-router-dom'
-import { SITE_TAGLINE, SITE_TITLE } from '../config'
+import { SITE_CREDIT_SCHOOL, SITE_CREDIT_SHOW_HEADER, SITE_TAGLINE, SITE_TITLE } from '../config'
 import { allReal, realSections, updatedLine } from '../data'
 
 export function SiteHeader({ updatedText }: { updatedText?: string } = {}) {
@@ -10,6 +10,14 @@ export function SiteHeader({ updatedText }: { updatedText?: string } = {}) {
           {SITE_TITLE}
         </Link>
         <p className="site-tagline">{SITE_TAGLINE}</p>
+        {SITE_CREDIT_SHOW_HEADER && (
+          <p className="site-tagline site-tagline-credit">
+            A student project for PNWER by{' '}
+            <a href={SITE_CREDIT_SCHOOL.url} target="_blank" rel="noreferrer">
+              {SITE_CREDIT_SCHOOL.name}
+            </a>
+          </p>
+        )}
         <nav className="site-nav" aria-label="Main">
           <NavLink to="/" end>
             Dashboard

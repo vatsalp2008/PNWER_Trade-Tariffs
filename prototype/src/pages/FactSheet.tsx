@@ -9,7 +9,7 @@ import { PageWatermark } from '../components/SampleWatermark'
 import { Stat } from '../components/Stat'
 import { TariffTable } from '../components/TariffTable'
 import { TopProductsTable } from '../components/TopProductsTable'
-import { SITE_TITLE } from '../config'
+import { SHEET_CREDIT, SITE_TITLE } from '../config'
 import {
   affordability,
   borderHeadlines,
@@ -410,7 +410,7 @@ function PageTwo({ j, scope }: { j: Jurisdiction; scope: ScopeId }) {
       </div>
 
       <footer className="sheet-foot">
-        <span>Page 2 of 2{lastUpdated ? ` · Updated ${dateLabel(lastUpdated)}` : ''}</span>
+        <span>Page 2 of 2{lastUpdated ? ` · Updated ${dateLabel(lastUpdated)}` : ''}{SHEET_CREDIT ? ` · ${SHEET_CREDIT}` : ''}</span>
         <span>
           {e.jobs === null ? '' : `${compactNum(e.jobs)} jobs · `}
           {usd(t.last12.exports + t.last12.imports)} total trade{anySample ? ' · some sample data' : ''}

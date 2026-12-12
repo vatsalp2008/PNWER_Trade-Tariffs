@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { NewsList } from '../components/NewsList'
 import { SiteHeader } from '../components/SiteHeader'
+import { CreditLine } from '../components/CreditLine'
 import { news, newsUpdated } from '../data'
 import { JURISDICTIONS, SECTORS } from '../data/reference'
 import type { NewsKind } from '../data/types'
@@ -82,6 +83,9 @@ export function News() {
           </p>
         </section>
       </main>
+      <footer className="site-foot">
+        <CreditLine />
+      </footer>
     </div>
   )
 }

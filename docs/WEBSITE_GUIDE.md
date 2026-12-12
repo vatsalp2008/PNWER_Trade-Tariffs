@@ -105,6 +105,7 @@ A **scope** is either "All traded goods", one sector, or one business.
 
 ### 2.1 Header
 - **Title and tagline.** Click the title to return to the dashboard from any page.
+- **Credit line** under the tagline: "A student project for PNWER by Northeastern University, Seattle" (links to the Seattle campus site). It's kept short and near the top so it shows inside PNWER's embed.
 - **Navigation:** *Dashboard*, *Trade & tariff updates*, *Data & verification* (`/data`), and *What the terms mean* (a plain-language glossary page, `/glossary`).
 - **Badges:**
   - **Official public data:** every section uses real data. If a section ever falls back to placeholders, this changes to a warning badge.
@@ -206,7 +207,7 @@ A long row of cards is itself the point: frequent changes make it hard for busin
 - **See all updates →** opens the full `/news` page.
 
 ### 2.9 Footer
-A plain-language data note, the full list of data sources with required credits (including Statistics Canada's "Adapted from…" wording), and a reminder that the policy timeline is still being verified.
+A plain-language data note, the full list of data sources with required credits (including Statistics Canada's "Adapted from…" wording), a reminder that the policy timeline is still being verified, and the team credit (team, university and student names). The *What the terms mean*, *Trade & tariff updates* and *Data & verification* pages end with the same credit.
 
 ### 2.10 Shareable links
 The dashboard remembers your choices in the address bar, so you can copy the URL and send someone exactly what you're looking at.
@@ -523,6 +524,9 @@ Each event in `prototype/src/data/tariff-events.json` looks like this:
 
 ### Add a PNWER statement
 Copy it from https://www.pnwer.org/trade-and-tariffs.html into `prototype/src/data/pnwer-engagement.json`, using the same fields as a team pick.
+
+### Change or remove the team credit
+All the credit text is in `prototype/src/config.ts`: the team name (`SITE_CREDIT_TEAM`), the university name and link (`SITE_CREDIT_SCHOOL`), the student names (`TEAM_MEMBERS`) and the line on page 2 of every fact sheet (`SHEET_CREDIT`). Set `SITE_CREDIT_SHOW_HEADER` to `false` to hide the header line, set `SHEET_CREDIT` to `''` to hide the fact-sheet line, or empty the `TEAM_MEMBERS` list to drop the names. Run the fit check after changing `SHEET_CREDIT`.
 
 ### Change the business list
 1. Edit `prototype/src/data/sectors.json`. Each business has:

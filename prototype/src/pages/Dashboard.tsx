@@ -8,6 +8,7 @@ import { NewsList } from '../components/NewsList'
 import { PolicyTimeline } from '../components/PolicyTimeline'
 import { RegionMap } from '../components/RegionMap'
 import { SiteHeader } from '../components/SiteHeader'
+import { CreditLine } from '../components/CreditLine'
 import {
   changeSince2024,
   counterTariffCost,
@@ -290,6 +291,7 @@ export function Dashboard() {
           </ul>
         )}
         <p>Policy events are compiled from public reporting and still need to be checked against official sources.</p>
+        <CreditLine />
       </footer>
     </div>
   )

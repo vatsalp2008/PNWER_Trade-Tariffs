@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { CartesianGrid, ComposedChart, Legend, Line, ReferenceArea, XAxis, YAxis } from 'recharts'
 import { ChartCard } from '../components/ChartCard'
 import { Stat } from '../components/Stat'
-import { SITE_TITLE } from '../config'
+import { SHEET_CREDIT, SITE_TITLE } from '../config'
 import { lastUpdated } from '../data'
 import { integration, loadCorridors, loadPair, sum12, type CorridorBundle, type CorridorIndex, type CorridorPair } from '../data/corridors'
 import { compare, loadRegional, type RegionalBundle } from '../data/regional'
@@ -256,7 +256,7 @@ function PageTwo({ ix, pair, p, s, regional }: { ix: CorridorIndex; pair: Corrid
         </section>
       </div>
       <footer className="sheet-foot">
-        <span>Page 2 of 2{lastUpdated ? ` · Updated ${dateLabel(lastUpdated)}` : ''}</span>
+        <span>Page 2 of 2{lastUpdated ? ` · Updated ${dateLabel(lastUpdated)}` : ''}{SHEET_CREDIT ? ` · ${SHEET_CREDIT}` : ''}</span>
         <span>{ix.provinces[p]} ↔ {ix.states[s]} corridor · {usd((sum12(ix, ix.series[`${p}|${s}|exp|total`]) ?? 0) + (sum12(ix, ix.series[`${p}|${s}|imp|total`]) ?? 0))} two-way trade</span>
       </footer>
     </article>
